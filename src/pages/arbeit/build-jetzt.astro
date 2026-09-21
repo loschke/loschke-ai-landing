@@ -10,7 +10,7 @@ import CTA from "@components/sections/CTA.astro";
 
 <FrameLayout
   title="build.jetzt – Eine agentische KI-Plattform, selbst gebaut"
-  description="Warum ich eine eigene KI-Plattform gebaut habe: Das Beste aus Claude und Gemini, plus Review-Modus, eigene Asset-Produktion und eingebauter Datenschutz. Eine Bau-Geschichte."
+  description="Warum ich eine eigene KI-Plattform gebaut habe, und was beim zweiten Bau anders wurde: Aufträge im Hintergrund, Review-Modus für lange Texte, Datenschutz als Regelwerk statt als Versprechen. Eine Bau-Geschichte."
 >
   <!-- Hero: Wortmarke als Brand-Mark, beschreibende Headline -->
   <section
@@ -39,7 +39,8 @@ import CTA from "@components/sections/CTA.astro";
             class="text-xl sm:text-2xl md:text-[clamp(22px,2.6vw,32px)] font-serif font-normal leading-[1.4] text-[#525252]"
           >
             Eine agentische KI-Plattform. Aus Reibung im eigenen Alltag
-            entstanden. Heute Werkzeug, Lernprojekt und Begleittool in einem.
+            entstanden. Seit August 2026 zum zweiten Mal gebaut, diesmal
+            von Grund auf.
           </p>
         </HeroLine>
       </div>
@@ -86,9 +87,17 @@ import CTA from "@components/sections/CTA.astro";
           <p
             class="text-base sm:text-lg font-light leading-[1.7] text-[#525252] max-w-[680px] mb-10 md:mb-12"
           >
-            Sechs Ansichten aus der Plattform: vom Chat-Arbeitsplatz mit
-            Rückfragen und Vorlagen bis zur strukturierten Ablage und dem
-            Admin-Bereich. Klick aufs Bild für Vollbild.
+            Neun Ansichten aus der laufenden Plattform, alle aus echten
+            Dialogen. Vom Auftrag, der im Hintergrund weiterläuft, bis zur
+            Prüfung, die anhält, bevor eine IBAN das Haus verlässt. Klick aufs
+            Bild für Vollbild. Wer es lieber erzählt bekommt: Auf{" "}
+            <a
+              href="https://build.jetzt"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-accent border-b border-transparent hover:border-accent transition-colors duration-250"
+              >build.jetzt</a
+            >{" "}liegt ein Film von knapp zwei Minuten.
           </p>
         </Reveal>
 
@@ -97,40 +106,76 @@ import CTA from "@components/sections/CTA.astro";
             cols={3}
             items={[
               {
-                src: "/images/arbeit/build-app.png",
-                alt: "build.jetzt Chat-Interface mit Tool-Calls, Tabelle und Artifact-Panel mit generiertem Präsentations-Deck",
+                src: "/images/arbeit/build-auftrag-ergebnis.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: fertiger Recherche-Auftrag im Chat, rechts das Ergebnis als Dokument mit Kurzantwort und belegten Fundstellen",
                 caption:
-                  "Chat-Arbeitsplatz – Tool-Calls laufen inline, Ergebnisse landen als versionierte Artifacts im Seitenpanel.",
+                  "Ein Recherche-Auftrag, fertig. Kurzantwort oben, darunter die Fundstellen mit Quelle, Datum und Verlässlichkeit.",
               },
               {
-                src: "/images/arbeit/build-ask-user.png",
-                alt: "build.jetzt Ask-User-Modul: strukturierte Rückfrage mit Tabs, Auswahlliste und Freitextfeld",
+                src: "/images/arbeit/build-rueckfrage.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: ein Formular im Chat zur Workshop-Planung mit Textfeldern und Auswahlknöpfen",
                 caption:
-                  "Strukturierte Rückfragen – der Assistent fragt gezielt nach, bevor er entscheidet: Tabs, Auswahl, Freitext.",
+                  "Fehlen Angaben, baut der Assistant ein Formular und stellt es in den Chat. Dafür braucht es keine Prompt-Erfahrung.",
               },
               {
-                src: "/images/arbeit/build-quicktasks.png",
-                alt: "build.jetzt Quicktasks-Übersicht mit kuratierten Aufgaben-Vorlagen",
+                src: "/images/arbeit/build-skill-diagramm.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Beschreibung eines Reklamationsablaufs im Chat, rechts das daraus gerechnete Ablaufdiagramm",
                 caption:
-                  "Quicktasks – kuratierte Vorlagen für wiederkehrende Aufgaben: Brief schreiben, SWOT-Analyse, Landing Page.",
+                  "Vier Sätze über einen Reklamationsablauf, daneben das gerechnete Diagramm. Als SVG zum Mitnehmen.",
               },
               {
-                src: "/images/arbeit/build-design-library.png",
-                alt: "build.jetzt Design Library mit Bildstilen und Presets für KI-Bildgenerierung",
+                src: "/images/arbeit/build-experte-dashboard.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Chat mit dem Experten Frontend Builder, rechts ein Dashboard mit Kennzahlen und Diagramm",
                 caption:
-                  "Design-Library – erprobte Bildstile und Presets, die sich direkt aus dem Chat ansteuern lassen.",
+                  "Ein Experte übernimmt den ganzen Chat. Das Dashboard rechts ist eine kleine App, die im Panel läuft.",
               },
               {
-                src: "/images/arbeit/build-artifacts.png",
-                alt: "build.jetzt Meine Dateien: strukturierte Ablage aller Artifacts, filterbar nach Typ",
+                src: "/images/arbeit/build-review.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Review-Ansicht eines Dokuments mit den Knöpfen Passt, Ändern, Frage und Raus je Abschnitt",
                 caption:
-                  "Meine Dateien – alles, was im Chat entsteht, landet hier filterbar: Research, Dokumente, Bilder, Code.",
+                  "Der Review-Modus. Je Abschnitt: passt, ändern, Frage, raus. Ein Knopf schickt alles zurück in den Chat.",
               },
               {
-                src: "/images/arbeit/build-admin.png",
-                alt: "build.jetzt Admin-Bereich: Tabelle mit 34 Skills, Kategorien und Konfigurationen",
+                src: "/images/arbeit/build-meine-dateien.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Ansicht Meine Dateien mit Karten für Dokument, Audio, Bild und Apps",
                 caption:
-                  "Admin-Bereich – Skills, Experten, Modelle und Features werden hier zentral konfiguriert.",
+                  "Meine Dateien. Alles, was in den Chats entstanden ist, filterbar und mit dem Weg zurück zum Gespräch.",
+              },
+              {
+                src: "/images/arbeit/build-sicherer-chat.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Eingabefeld mit aktivem Schalter Sicher und Hinweis auf das Modell bei STACKIT in Deutschland",
+                caption:
+                  "Der Schalter „Sicher“ sitzt im Eingabefeld. Darunter steht sofort, welches Modell gilt und was dabei aus ist.",
+              },
+              {
+                src: "/images/arbeit/build-datenpruefung.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Dialog Sensible Daten in deiner Nachricht mit maskierter Vorschau und drei Handlungsoptionen",
+                caption:
+                  "Vor dem Senden hält die Prüfung an. Drei Funde, jeder schon so gezeigt, wie er maskiert hinausginge.",
+              },
+              {
+                src: "/images/arbeit/build-datenschutz-stufen.webp",
+                width: 1600,
+                height: 940,
+                alt: "build.jetzt: Verwaltung mit den vier Datenschutz-Stufen Aus, Hinweisen, Maskieren und Streng",
+                caption:
+                  "Vier Stufen, von Aus bis Streng. Die Verwaltung legt sie fest, abschalten kann ein Nutzer sie nicht.",
               },
             ]}
           />
@@ -162,35 +207,48 @@ import CTA from "@components/sections/CTA.astro";
     </p>
   </ContentSection>
 
-  <ContentSection label="Was fehlte" title="Vier Lücken" variant="soft">
-    <h3>Ein Review-Modus für lange Texte</h3>
+  <ContentSection
+    label="Was v1 gezeigt hat"
+    title="Vier Lehren aus dem ersten Bau"
+    variant="soft"
+  >
     <p>
-      Wenn du ein 20-Seiten-Konzept oder eine ausgearbeitete Strategie hast,
-      ist Feedback über ein Prompt-Feld praktisch unmöglich. Du brauchst eine
-      Oberfläche, in der du den Text liest, kommentierst und die KI gezielt auf
-      Abschnitte ansetzt. Das habe ich selbst gebraucht und selbst gebaut.
+      Die erste Fassung lief ein Jahr im Alltag. Sie ist nicht an der Technik
+      gescheitert, sondern an vier Stellen, an denen ich selbst regelmäßig
+      ausgestiegen bin.
     </p>
 
-    <h3>Eigene Asset-Produktion</h3>
+    <h3>Warten war der eigentliche Bremsklotz</h3>
     <p>
-      Nicht nur Text raus, sondern Präsentationen, Bilder, Audio,
-      Office-Dokumente. Direkt im Chat, versioniert, editierbar. 21 Werkzeuge
-      an einem Arbeitsplatz.
+      Eine gründliche Recherche dauert Minuten, ein Unternehmens-Report länger.
+      In v1 saß ich davor und schaute zu. Heute startet so etwas als Auftrag im
+      Hintergrund, zeigt seine Schritte im Chat, und ich mache in der Zeit etwas
+      anderes. Das Ergebnis liegt danach als Dokument da.
     </p>
 
-    <h3>Inline YouTube-Analyse</h3>
+    <h3>Gute Ergebnisse hingen daran, wie gut jemand prompten kann</h3>
     <p>
-      Ich schaue viel Fach-Content. Transkripte durchsuchen, Kernaussagen
-      extrahieren, Zeitstempel verlinken. Das konnte kein bestehendes Tool so,
-      wie ich es brauchte.
+      Das war die unangenehmste Lehre, weil ich sie erst bei anderen gesehen
+      habe. Wer wusste, welche Angaben zählen, bekam etwas Brauchbares. Alle
+      anderen bekamen Mittelmaß. Jetzt stellt der Assistant ein Formular in den
+      Chat, wenn ihm etwas fehlt, statt zu raten. Die Hürde liegt nicht mehr
+      beim Formulieren, sondern beim Antworten.
     </p>
 
-    <h3>Datenschutz, der mitdenkt</h3>
+    <h3>Ergebnisse versanken im Verlauf</h3>
     <p>
-      Bevor eine Nachricht rausgeht, prüft das System auf personenbezogene
-      Daten. E-Mail-Adressen, IBANs, Steuer-IDs, Telefonnummern. Nicht als
-      nachgelagertes Feature, sondern eingebaut. Bis hin zur Air-Gapped-Variante
-      ohne externe APIs.
+      Was im Chat entstand, war nach drei Tagen nicht mehr auffindbar. Heute ist
+      jedes Ergebnis eine Datei mit Fassungen, die neben dem Chat aufgeht und
+      danach in der Ablage liegt. Von dort führt ein Weg zurück in das Gespräch,
+      aus dem sie stammt.
+    </p>
+
+    <h3>Was fehlte, konnte nur ich nachbauen</h3>
+    <p>
+      Jede neue Fähigkeit war ein Commit von mir. Für ein Werkzeug, das andere
+      Leute benutzen sollen, ist das eine Sackgasse. Eigene Experten, Skills und
+      Starter entstehen heute im Gespräch mit dem Assistant, und eigene Systeme
+      hängen per MCP dran. Dafür braucht niemand mich.
     </p>
   </ContentSection>
 
@@ -216,16 +274,93 @@ import CTA from "@components/sections/CTA.astro";
     </blockquote>
     <p>
       Das ist die These: Agentische Chat-Systeme brauchen eine
-      Abstraktionsschicht, die selbst erkennt, wann Deep Research, wann Canvas,
-      wann Artifact sinnvoll ist. Weniger Optionen für den Menschen. Mehr
-      smartes Agieren im Hintergrund.
+      Abstraktionsschicht, die selbst erkennt, wann eine Aufgabe in den
+      Hintergrund gehört und wann ein Skill dran ist. Weniger Optionen für den
+      Menschen. Mehr smartes Agieren im Hintergrund.
+    </p>
+  </ContentSection>
+
+  <ContentSection
+    label="Der zweite Bau"
+    title="Von v1 zu v2"
+    variant="soft"
+  >
+    <p>
+      Seit August 2026 steht die zweite Fassung. Nicht als Aufräumen, sondern
+      als Neubau: Die Oberfläche ist nur noch Oberfläche, die Logik sitzt in
+      einem eigenen Server. Damit lässt sich beides getrennt betreiben, und die
+      Plattform hängt nicht mehr an einem Anbieter.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Stelle</th>
+          <th>v1</th>
+          <th>v2</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Logik</td>
+          <td>Vercel AI SDK im selben Deployment</td>
+          <td>Eigener Server auf Mastra</td>
+        </tr>
+        <tr>
+          <td>Datenbank</td>
+          <td>Neon</td>
+          <td>Gewöhnliches PostgreSQL</td>
+        </tr>
+        <tr>
+          <td>Betrieb</td>
+          <td>Vercel</td>
+          <td>Docker, zweite Instanz auf Hetzner</td>
+        </tr>
+        <tr>
+          <td>Fremde Systeme</td>
+          <td>Eingebaute Werkzeuge</td>
+          <td>MCP in beide Richtungen</td>
+        </tr>
+        <tr>
+          <td>Erweitern</td>
+          <td>Nur im Code</td>
+          <td>Experten, Skills und Starter im Chat</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      <strong>Gebaut habe ich das allein, mit Coding Agents.</strong> Jede
+      Architektur-Weiche steht vor dem Bau schriftlich fest, mit Preis, Rückweg
+      und Prüfpunkt. Inzwischen sind das knapp sechzig Entscheidungen. Das
+      klingt nach Bürokratie, spart aber genau die Runden, in denen man sonst
+      dieselbe Frage zum dritten Mal diskutiert.
+    </p>
+
+    {/* „air-gapped ready" ist bewusst gewählt, nicht geerbt. Rico am 2026-09-21
+        (bj-f3): Ollama als Provider ist geprüft und ein überschaubarer Umbau,
+        damit lehnen wir uns nicht zu weit aus dem Fenster. Der Begriff
+        „Air-Gapped-Variante" aus v1 ist dafür gestrichen. Die drei Sätze
+        darunter sind die Belege, sie gehören zusammen. */}
+    <h3>Eigenbetrieb und was er heute schon kann</h3>
+    <p>
+      Beide Teile laufen als Docker-Image. Die Datenbank ist ein gewöhnliches
+      PostgreSQL, der Dateispeicher jeder S3-kompatible. Ihr bringt die
+      Infrastruktur mit, ich die Software. Eine zweite Instanz läuft bereits
+      genau so.
+    </p>
+    <p>
+      Damit ist die Plattform <strong>air-gapped ready</strong>. Die Prüfung auf
+      sensible Daten arbeitet als Regelwerk auf dem eigenen Server, ohne einen
+      Aufruf nach außen. Lokale Modelle über Ollama sind geprüft, der Umbau
+      dafür ist überschaubar. Was heute noch nicht ohne mich geht: Die Anmeldung
+      läuft über meinen Dienst.
     </p>
   </ContentSection>
 
   <ContentSection
     label="Heute"
     title="Was es heute ist"
-    variant="soft"
   >
     <blockquote>
       Als KI-Berater muss ich verstehen, wie agentische Systeme funktionieren.
@@ -233,11 +368,11 @@ import CTA from "@components/sections/CTA.astro";
     </blockquote>
     <p>
       <strong>Showcase.</strong> Die Plattform zeigt, was möglich ist, wenn man
-      KI-Systeme konsequent zu Ende denkt. 20+ integrierte Werkzeuge plus
-      spezialisierte Experten, die sich wie echte Fachkollegen verhalten — sie
-      bringen Kontext, Methodik und eigene Skills mit und helfen im Dialog
-      besser als ein generischer Chat. Dazu ein Artifact-System für HTML, Code,
-      Bilder, Audio und Dokumente. Alles versioniert, alles editierbar.
+      KI-Systeme konsequent zu Ende denkt. Statt einer Werkzeugliste gibt es
+      sechs Bausteine, die zusammenspielen: den Assistant für den Normalfall,
+      Experten als Rolle für einen ganzen Chat, Skills für Können, das bei
+      Bedarf dazukommt, Starter für den guten Anfang, Aufträge für alles, was
+      länger dauert, und Verbindungen für eigene Systeme.
     </p>
     <p>
       <strong>Lernprojekt.</strong> Jede Zeile Code hat mein Verständnis für
@@ -254,12 +389,11 @@ import CTA from "@components/sections/CTA.astro";
     </p>
   </ContentSection>
 
-  <ContentSection label="Status" title="Wie es weitergeht">
+  <ContentSection label="Status" title="Wie es weitergeht" variant="soft">
     <p>
-      build.jetzt ist bisher ein Solo-Projekt. Ich habe es alleine entworfen,
-      entwickelt und deployed. Next.js, TypeScript, Vercel AI SDK, Neon
-      Postgres. Der Stack ist produktionsreif, die Architektur ist auf
-      Multi-Instanz ausgelegt.
+      Der Stack: Next.js für die Oberfläche, ein eigener Server auf Mastra für
+      Assistant, Aufträge und Werkzeuge, MCP in beide Richtungen. Darunter
+      PostgreSQL und ein S3-kompatibler Speicher, betrieben in Deutschland.
     </p>
     <p>
       Ob daraus mal ein Produkt wird, ist offen. Was sicher ist: Die
@@ -267,17 +401,18 @@ import CTA from "@components/sections/CTA.astro";
       Beratung, und für die Unternehmen, die heute schon damit arbeiten.
     </p>
     <p>
-      Ich baue alleine, bin aber offen für Austausch mit Entwicklern,
-      Designern und Product-Leuten, die ähnliche Fragen umtreiben.
+      <strong>Eine Rolle suche ich ausdrücklich: Mitbauer.</strong> Entwicklung,
+      Design, Betrieb. Die Technik steht und läuft im Alltag. Ob daraus ein
+      Produkt wird, hängt nicht am Code, sondern an Leuten, die es mittragen.
     </p>
   </ContentSection>
 
   <CTA
     variant="dark"
     headline={"build.jetzt\nausprobieren"}
-    text="Die Plattform läuft als geschlossene Beta. Wenn du sie sehen oder im eigenen Kontext einsetzen willst, schreib mir. Zugang läuft über Freischaltung."
-    primaryHref="https://build.jetzt"
-    primaryLabel="Zur Plattform →"
+    text="Die Plattform läuft als geschlossene Beta. Schreib kurz, wer du bist und was du vorhast. Den Zugang gibt es danach von mir persönlich."
+    primaryHref="https://build.jetzt/#anfrage"
+    primaryLabel="Zugang anfragen →"
     primaryExternal={true}
     secondaryHref="/arbeit"
     secondaryLabel="← Zurück zur Arbeit"

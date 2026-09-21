@@ -44,7 +44,7 @@ Drei eigene Projekte, jedes aus echtem Bedarf entstanden — nicht Portfolio, so
 
 - [Detailseite](https://loschke.ai/arbeit/build-jetzt) · [Live-Plattform](https://build.jetzt)
 
-Aus dem täglichen Switchen zwischen Claude und Gemini wurde ein eigener Arbeitsplatz. 20+ integrierte Werkzeuge plus spezialisierte Experten, die im Dialog wie echte Fachkollegen helfen. Plus Review-Modus für lange Texte, eigene Asset-Produktion (Bilder, Audio, Office-Dokumente), eingebauter Datenschutz mit PII-Erkennung, bis hin zur Air-Gapped-Variante. These: Agentische Chat-Systeme brauchen eine Abstraktionsschicht, die selbst erkennt, wann welches Tool sinnvoll ist. Weniger Optionen für den Menschen, mehr smartes Agieren im Hintergrund. Stack: Next.js, TypeScript, Vercel AI SDK, Neon Postgres, Multi-Instanz-Architektur.
+Aus dem täglichen Switchen zwischen Claude und Gemini wurde ein eigener Arbeitsplatz. Seit August 2026 läuft die zweite Fassung, von Grund auf neu gebaut: Die Oberfläche ist nur noch Oberfläche, die Logik sitzt in einem eigenen Server. Sechs Bausteine statt einer Werkzeugliste: Assistant, Experte, Skill, Starter, Auftrag, Verbindung. Lang laufende Arbeit wird zum Auftrag im Hintergrund, jedes Ergebnis wird eine versionierte Datei, und wer im Chat nicht weiterkommt, bekommt ein Formular statt einer Rückfrage. Dazu Review-Modus für lange Texte, ein sicherer Chat über ein Modell in Deutschland und eine Prüfung auf sensible Daten in vier Stufen, die vor dem Senden greift. These: Agentische Chat-Systeme brauchen eine Abstraktionsschicht, die selbst erkennt, wann welches Werkzeug sinnvoll ist. Weniger Optionen für den Menschen, mehr smartes Agieren im Hintergrund. Stack: Next.js für die Oberfläche, eigener Server auf Mastra, MCP in beide Richtungen, PostgreSQL und S3-kompatibler Speicher, betrieben in Deutschland. Als Docker-Image auch im Eigenbetrieb, air-gapped ready.
 
 ### lernen.diy – Eine offene Lernplattform für KI
 
@@ -118,8 +118,8 @@ Vier Plattformen, ein Ziel: Menschen und Organisationen fit machen für die KI-�
 
 ### build.jetzt – Agentische KI-Plattform
 - **Funktion:** Eigene Plattform für agentisches Arbeiten mit KI; Werkzeug, Lernprojekt und Begleittool für Beratungskunden
-- **Inhalte:** 20+ integrierte Werkzeuge, spezialisierte Experten, Artifacts, Datenschutz-Layer
-- **Perspektive:** „KI sollte sich anfühlen wie ein gutes Team."
+- **Inhalte:** Sechs Bausteine (Assistant, Experte, Skill, Starter, Auftrag, Verbindung), Ergebnisse als versionierte Dateien, Review-Modus, sicherer Chat, Datenschutz-Prüfung in vier Stufen
+- **Perspektive:** „Ein Assistant, der Arbeit abnimmt. Nicht nur Fragen beantwortet."
 - **Zielgruppe:** Power-User; Unternehmen ohne etabliertes KI-Ökosystem
 - **URL:** [build.jetzt](https://build.jetzt)
 

@@ -3,6 +3,9 @@ interface Item {
   src: string;
   alt: string;
   caption?: string;
+  /** Natürliche Bildmaße. Default 1440x900, die Aufnahmen aus build.jetzt v2 sind 1600x940. */
+  width?: number;
+  height?: number;
 }
 
 interface Props {
@@ -35,8 +38,8 @@ const gridCols =
           <img
             src={item.src}
             alt={item.alt}
-            width="1440"
-            height="900"
+            width={item.width ?? 1440}
+            height={item.height ?? 900}
             loading="lazy"
             class="block w-full h-auto transition-transform duration-400 group-hover:scale-[1.02]"
           />
