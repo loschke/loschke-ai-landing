@@ -54,7 +54,7 @@ export function TopicCard({
             <h3
               className="text-xl sm:text-2xl md:text-[clamp(24px,3vw,32px)] font-black tracking-[-0.02em] leading-[1.1] mb-3 transition-colors duration-300"
               style={{
-                color: isHovered ? "#FC2D01" : "#151416",
+                color: isHovered ? "var(--color-accent-ink)" : "#151416",
               }}
             >
               {title}

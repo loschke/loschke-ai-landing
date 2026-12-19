@@ -5,7 +5,17 @@
   --font-sans: "Noto Sans", sans-serif;
   --font-serif: "Instrument Serif", serif;
 
-  --color-accent: #FC2D01;
+  /* Akzent in zwei Rollen (ADR 0003, Farbtest 31.10.2026):
+     accent für Rahmen, Punkt, Linien und Flächen ohne Text darauf,
+     accent-ink für Links, kleinen Text und Knöpfe mit weißer Schrift (mindestens 4,5 : 1 auf Weiß).
+     #DD2D4A trägt beide Rollen (4,62 : 1). Ein hellerer Ton für accent braucht ein dunkleres
+     accent-ink, etwa #FF7A50 mit #C8401A. Zurück zum bisherigen Orange: beide auf #FC2D01. */
+  --color-accent: #DD2D4A;
+  --color-accent-ink: #DD2D4A;
+  /* Ableitung für Text auf dunklen Flächen: gleicher Farbton (OKLCH 18,4°), Helligkeit
+     0,59 → 0,69, Sättigung auf 85 %. 6,06 : 1 auf #151416, 5,50 : 1 auf #1E1E20.
+     Nur für Text und Linien auf Dunkel; Knöpfe mit weißer Schrift bleiben accent-ink. */
+  --color-accent-dunkel: #F5646F;
   --color-dark: #151416;
   --color-light-gray: #f5f5f5;
 }
