@@ -32,8 +32,10 @@ function formatQuarter(date?: Date): string | null {
 const quarter = formatQuarter(pubDate);
 ---
 
+<!-- pt hält lange Titel unter der festen Navigation (Unterkante 88 px, ab sm 98 px).
+     Bei kurzen Titeln ändert sich nichts: der Abstand zählt in die Mindesthöhe. -->
 <header
-  class="min-h-[60vh] flex items-end px-6 sm:px-10 md:px-16 lg:px-20 pb-12 md:pb-16"
+  class="min-h-[60vh] flex items-end px-6 sm:px-10 md:px-16 lg:px-20 pt-28 sm:pt-32 pb-12 md:pb-16"
 >
   <div
     class="grid grid-cols-1 md:grid-cols-[minmax(100px,240px)_1fr] gap-6 md:gap-12 lg:gap-15 items-end w-full"
