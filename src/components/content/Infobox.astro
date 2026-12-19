@@ -56,14 +56,15 @@ const displayTitle = title || c.defaultTitle;
     <span class:list={["text-xs", c.iconColor]}>{c.icon}</span>
     <p
       class:list={[
-        "text-[11px] font-medium tracking-[0.08em] uppercase",
+        "text-[12px] font-semibold tracking-[0.08em] uppercase",
         c.iconColor,
       ]}
     >
       {displayTitle}
     </p>
   </div>
-  <div class="text-[15px] font-light leading-[1.7] text-[#525252]">
+  <!-- Mehrere Absätze bekommen Abstand, fette Zeilenanfänge dienen als kleine Überschrift -->
+  <div class="text-[16px] md:text-[17px] font-normal leading-[1.7] text-[#404040] [&>p+p]:mt-4 [&_strong]:font-semibold [&_strong]:text-dark">
     <slot />
   </div>
 </aside>

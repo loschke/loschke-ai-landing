@@ -7,8 +7,18 @@ function useInView(threshold = 0.12) {
     const el = ref.current;
     if (!el) return;
     const obs = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) { setInView(true); obs.unobserve(el); } },
-      { threshold }
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        // Ein sehr hoher Block (langer Artikeltext) erreicht den Schwellenwert nie:
+        // 8 % von 13.000 px sind höher als das Fenster. Dann zählt die erste Berührung.
+        const sichtfeld = entry.rootBounds?.height ?? window.innerHeight;
+        const unerreichbar = entry.boundingClientRect.height * threshold > sichtfeld * 0.5;
+        if (unerreichbar || entry.intersectionRatio >= threshold) {
+          setInView(true);
+          obs.unobserve(el);
+        }
+      },
+      { threshold: [0, threshold] }
     );
     obs.observe(el);
     return () => obs.disconnect();

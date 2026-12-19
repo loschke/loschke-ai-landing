@@ -1,0 +1,255 @@
+---
+title: "KI-Trends 2027: Was ich an deiner Stelle angehen würde"
+excerpt: Ich habe die Trendlisten der großen Analysehäuser für 2027 gelesen. Das hier ist meine eigene Liste. Zehn Themen unter drei Fragen, mit meiner Einordnung und einer Empfehlung je Thema.
+summary: >-
+  Zehn Themen, die 2027 für Unternehmen zählen, sortiert in drei Blöcke. Wer
+  nur drei angehen kann, nimmt Kontext, Cybersecurity und den Chat als
+  Arbeitsplatz.
+
+  - **Wann kann ich mich auf KI verlassen?** Wenn sie dein Unternehmen kennt und geregelt ist, was sie selbst entscheiden darf
+  - **Was ändert sich für meine Leute?** Aus dem Chat wird ein Arbeitsplatz, Software wird schnell gebaut und wieder weggeworfen, und es entstehen neue Aufgaben statt neuer Jobtitel
+  - **Was kommt von außen auf uns zu?** Steigende Kosten, Kunden, die ihre KI vorschicken, die Abhängigkeit von Anbietern, schnellere Angriffe und die KI-Regeln der EU
+
+  Ein Thema steht in keiner der großen Trendlisten: der Chat als Arbeitsplatz.
+pubDate: 2026-12-19
+category: vision
+featured: false
+ogImage: /images/og/og-ki-trends-2027.png
+tags:
+  - KI-Trends
+  - Agenten
+  - Kontext
+  - Zukunft der Arbeit
+  - AI Act
+readTime: 17 min
+audioSrc: /audio/ki-trends-2027.mp3
+draft: false
+---
+
+Jedes Jahr im Herbst erscheinen die Trendlisten der großen Analysehäuser. Für 2027 habe ich sie genauer gelesen: Gartner, Forrester, IDC, PwC, Capgemini und a16z, dazu die deutschen Zahlen von Bitkom. Vieles deckt sich mit dem, was ich in Kundenprojekten und beim eigenen Bauen erlebe. An einigen Stellen ziehe ich andere Schlüsse.
+
+Das hier ist deshalb meine eigene Liste: zehn Themen unter drei Fragen. Zu jedem steht, wie ich es einordne und was ich an deiner Stelle 2027 angehen würde. Ein Thema fehlt in allen großen Listen und gehört für mich trotzdem zu den wichtigsten: der Chat als Arbeitsplatz. Wo Zahlen Prognosen sind, zeigen sie, wohin die Häuser schauen. Eintreten müssen sie nicht.
+
+## Die zehn Themen auf einen Blick
+
+{% table %}
+---
+* A. Wann kann ich mich auf KI verlassen? {% .gruppe %}
+---
+* 1\. KI muss dein Unternehmen kennen
+---
+* 2\. Nicht jede Aufgabe braucht eine KI, die selbst entscheidet
+---
+* B. Was ändert sich für meine Leute? {% .gruppe %}
+---
+* 3\. Aus dem Chat wird ein Arbeitsplatz
+---
+* 4\. Software wird schnell gebaut und schnell wieder weggeworfen
+---
+* 5\. Neue Aufgaben, keine neuen Jobtitel
+---
+* C. Was kommt von außen auf uns zu? {% .gruppe %}
+---
+* 6\. KI wird teurer, als die Preisliste verspricht
+---
+* 7\. Dein nächster Kunde schickt seine KI vor
+---
+* 8\. Unabhängig ist, wer den Anbieter wechseln kann
+---
+* 9\. Angriffe werden schneller, als Menschen reagieren können
+---
+* 10\. Die KI-Regeln der EU werden verbindlich
+{% /table %}
+
+## A. Wann kann ich mich auf KI verlassen?
+
+2026 war viel von Agenten die Rede. Gemeint waren meist Automatisierungen mit KI: Eingänge sortieren, Daten übertragen, Texte nach Vorlage erzeugen. Ein Agent ist mehr. Er erledigt eine Aufgabe selbstständig in mehreren Schritten und entscheidet dabei selbst, wie er vorgeht. 2027 kommen solche echten agentischen Systeme häufiger produktiv zum Einsatz.
+
+Ob sie dort etwas taugen, hängt weniger am Modell als an zwei Fragen. Wie gut kennt der Agent dein Unternehmen? Und wie klar ist geregelt, was er selbst entscheiden darf?
+
+### 1. KI muss dein Unternehmen kennen
+
+Allgemeinwissen bringt jedes Modell mit. Was es nicht kennt, sind deine Begriffe, deine Regeln und die Ausnahmen, die heute nur in den Köpfen erfahrener Leute stecken. Genau dort entscheidet sich, ob ein Agent brauchbare Ergebnisse liefert oder plausibel klingenden Unsinn.
+
+Der häufigste Irrtum dabei lautet: „Wir haben doch SharePoint angebunden.“ Ein angebundener SharePoint oder ein Confluence ist noch kein Unternehmenswissen. Es ist eine Sammlung von Dokumenten, Altes neben Neuem, Entwürfe neben Freigaben, drei Fassungen derselben Präsentation. Ein Agent sucht sich daraus etwas heraus und findet mit Glück das Richtige. Welche Fassung gilt, sieht er nicht.
+
+**Kontextarbeit heißt, Wissen ausdrücklich für Agenten aufzubereiten.** Dazu gehören drei Dinge:
+
+- **Auswählen:** entscheiden, welche Inhalte gelten. Lieber zwanzig geprüfte Seiten als zweitausend ungeprüfte Dokumente
+- **Umwandeln:** Was für Menschen gestaltet wurde, also PDFs und Präsentationen, in schlichte Formate bringen: Textdateien, HTML oder JSON. Darin erkennt eine Maschine Aufbau und Zusammenhang
+- **Pflegen:** festlegen, wer für einen Inhalt zuständig ist und wann er abläuft
+
+Diese Arbeit bleibt nicht bei der IT, denn was gilt, wissen nur die Fachbereiche. Zum Kontext zählen für mich auch die eigenen Abläufe. Ein Skill ist am Ende ein Ablauf, der so beschrieben ist, dass ein Agent ihn ausführen kann.
+
+Ich arbeite selbst mit einem Wissenssystem, aus dem meine Agenten lesen. Die wichtigste Erfahrung daraus: Was niemand pflegt, wird zur Fehlerquelle, weil ein Agent Veraltetes genauso überzeugt wiedergibt wie Aktuelles. Bei Gartner heißt das Prinzip dahinter „Decay by Design“: Wissen darf ablaufen.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+In einem Bereich anfangen. Statt alles anzubinden, die Dokumente auswählen, die dort wirklich gelten, sie in maschinenlesbare Form bringen und einen Verantwortlichen benennen. Dazu die Begriffe festlegen, die heute jeder anders versteht, und die fünf wichtigsten Abläufe so beschreiben, dass ein Agent sie ausführen kann.
+{% /infobox %}
+
+### 2. Nicht jede Aufgabe braucht eine KI, die selbst entscheidet
+
+Meine Testfrage für jedes Vorhaben lautet: Muss hier jemand urteilen? Urteilen heißt abwägen, wo die Regel nicht reicht. Eine Rechnung mit der Bestellung abgleichen ist eine Regel. Entscheiden, ob ein langjähriger Kunde trotz abgelaufener Frist Kulanz bekommt, ist ein Urteil.
+
+Der Vergleich mit Menschen hilft. Manche Aufgaben gibst du einer Aushilfe mit Checkliste, für andere brauchst du eine erfahrene Kollegin. Die erste Sorte lässt sich automatisieren, und das ist billiger und verlässlicher als jeder Agent. Die zweite Sorte ist der Platz für Agenten.
+
+| Automatisierung reicht | Ein Agent lohnt sich |
+|---|---|
+| Die Regel lässt sich vollständig aufschreiben | Es gibt Ausnahmen, die niemand vorhersehen kann |
+| Gleiche Eingabe, gleiches Ergebnis | Zwei erfahrene Leute könnten verschieden entscheiden |
+| Die Daten aus dem Vorgang genügen | Es braucht Wissen über Kunde, Vorgeschichte und Umfeld |
+| Beispiel: Rechnung mit Bestellung abgleichen | Beispiel: Reklamation bewerten und Kulanz vorschlagen |
+
+So findest du die passenden Aufgaben: Geh die wiederkehrenden Vorgänge eines Teams durch und frag, an welcher Stelle heute jemand nachdenken muss. Wo niemand nachdenkt, reicht eine Automatisierung. Wo jemand abwägt, kann ein Agent helfen. Dort braucht er klare Grenzen, sonst entscheidet er Dinge, die niemand an ihn abgeben wollte. Mehr Freiheit bekommt er wie ein neuer Mitarbeiter: Schritt für Schritt, wenn er nachweislich zuverlässig und nachvollziehbar arbeitet.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Bei jedem geplanten Agenten zuerst prüfen, ob die Aufgabe ein Urteil braucht. Wenn ja, schriftlich festlegen, was er ohne Rückfrage darf und wer ihn abschalten kann.
+{% /infobox %}
+
+## B. Was ändert sich für meine Leute?
+
+Mit Agenten ändert sich die Oberfläche, über die wir arbeiten. Software lebt kürzer. Und die Aufgaben der Menschen verschieben sich. Alle drei Veränderungen laufen gleichzeitig.
+
+### 3. Aus dem Chat wird ein Arbeitsplatz
+
+Das Chatfenster verschwindet nicht. Es wird zur Arbeitsfläche. Agenten antworten zunehmend mit Oberflächen, die man bedienen kann: ein Formular zum Freigeben, eine Tabelle zum Vergleichen, ein Diagramm, an dem man direkt weiterarbeitet. Im Gespräch entstehen live ein Whiteboard, ein Entwurf oder eine Übersicht aus der Wissensdatenbank, gesteuert per Text oder per Sprache. Der Fachbegriff dafür ist Generative UI: Die Oberfläche wird im Moment erzeugt, passend zur Aufgabe.
+
+In den großen Trendlisten fehlt dieses Thema. Dort steht nur, dass die feste Oberfläche verschwindet, bis hin zu Software ganz ohne eigene Oberfläche, sogenannten headless Apps. Was an ihre Stelle tritt, bleibt offen. Die Bausteine dafür gibt es schon. Mit Googles A2UI setzen Agenten Oberflächen aus geprüften Komponenten zusammen, und MCP Apps bringen seit Januar 2026 die Bedienoberfläche eines Dienstes direkt in den Chat.
+
+Generative UI ist der Kern, MCP Apps und headless Apps sind die Bauformen. Für Unternehmen heißt das, dass das eigene Design-System zum Wortschatz des Agenten wird. Er setzt aus diesen Komponenten zusammen, was gerade gebraucht wird, und bleibt dabei im Look der Marke. Die Oberfläche muss außerdem klar zeigen, wo ein Mensch freigibt (Human in the Loop) und wo er nur noch draufschaut (Human on the Loop).
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Die eigenen internen Systeme für Agenten öffnen, über MCP, den offenen Standard dafür. Am besten mit dem System anfangen, das dein Team am häufigsten öffnet. Dabei mehr bauen als eine Datenschnittstelle und eine bedienbare Oberfläche mitliefern, die direkt im Chat erscheint. Dann muss niemand für jeden Handgriff das Programm wechseln.
+{% /infobox %}
+
+### 4. Software wird schnell gebaut und schnell wieder weggeworfen
+
+Wenn Bauen kaum noch etwas kostet, entsteht Software für einen Zweck und eine begrenzte Zeit. Ein Prototyp ist heute schnell gebaut, an echte Daten angebunden und funktionsfähig. Trotzdem bleibt er der Startpunkt und wird nicht automatisch zum Produkt. Bei Altsystemen kippt die Rechnung: In immer mehr Fällen wird ein Neubau günstiger als der Weiterbetrieb.
+
+Billig ist das Bauen. Das Abschalten ist es nicht. Eine Wegwerf-App, die niemand abschaltet, wird zur Schatten-IT, mit offenen Zugängen, alten Datenständen und ohne Verantwortlichen. Bei der Ablösung von Altsystemen bleiben die teuren Teile teuer. Die Tabelle zeigt, wo sich die Kosten verschieben:
+
+| Was billig wird | Was teuer bleibt |
+|---|---|
+| Einen Prototyp bauen | Betrieb, Pflege und Verantwortung |
+| Ersatz für ein Altsystem schreiben | Datenmigration und Anbindung an andere Systeme |
+| Eine App für einen bestimmten Zweck | Sie abschalten, wenn der Zweck erfüllt ist |
+| Neue Funktionen ausprobieren | Die Menschen umstellen, die damit arbeiten |
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Für jede neue Anwendung von Anfang an einen Besitzer und ein Ablaufdatum festlegen. Bei Altsystemen neu rechnen, ob der Weiterbetrieb noch billiger ist als ein Neubau.
+{% /infobox %}
+
+### 5. Neue Aufgaben, keine neuen Jobtitel
+
+KI schafft weniger neue Jobtitel als neue Aufgaben. Titel wie Prompt Engineer oder KI-Manager tauchen auf, sagen aber wenig darüber, was jemand den Tag über tut. Die eigentliche Veränderung liegt eine Ebene tiefer: Es entstehen Aufgabenpakete, und die verteilen sich je nach Talent, Erfahrung und Gelerntem neu auf die Menschen, die schon da sind.
+
+Dazu kommt, dass sich die Grenzen der Fachrollen auflösen. Mit KI-Unterstützung erledigen viele heute selbst, was an ihre Rolle angrenzt und wofür sie früher jemanden fragen mussten. Die Marketingmanagerin wertet ihre Daten selbst aus, der Vertriebsleiter baut sich sein Werkzeug, die Entwicklerin schreibt den Text zur neuen Funktion. Die Fachrolle sagt damit immer weniger darüber, wer eine Aufgabe übernimmt. Es zählt, wer die passenden Fähigkeiten und das Talent dafür mitbringt.
+
+Die großen KI-Labs zeigen, wie es gehen kann. Dort heißen viele Stellen schlicht „Member of Technical Staff“. Die Rolle ist offen, beschrieben werden die Aufgaben. Ich halte das für ein gutes Vorbild, auch außerhalb der Technik, etwa als Member of Creative Staff oder Member of People Staff. Dazu gehört eine unbequeme Frage: Wer hat in fünf Jahren Erfahrung, wenn heute die Einsteiger fehlen? PwC nennt das „Judgement Debt“. Gemeint ist das fehlende Urteilsvermögen, wenn niemand mehr die Grundlagen selbst gelernt hat.
+
+**Fünf Fähigkeiten, die 2027 wichtiger werden:**
+
+- **Kontext aufbereiten:** Wissen und Abläufe so beschreiben, dass Agenten damit arbeiten können
+- **Aufgaben präzise beschreiben:** klar sagen, woran man ein gutes Ergebnis erkennt
+- **Ergebnisse prüfen und beurteilen,** statt sie selbst herzustellen
+- **Agenten steuern:** Aufgaben verteilen, Befugnisse setzen, eingreifen
+- **Systemdenken:** Zusammenhänge und Nebenwirkungen erkennen
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Für ein Team auflisten, welche Aufgaben durch KI neu entstehen, und klären, wem sie zufallen. Grundfähigkeiten bewusst weiter üben, auch wenn KI sie übernehmen könnte.
+{% /infobox %}
+
+## C. Was kommt von außen auf uns zu?
+
+Die letzten fünf Themen betreffen weniger die tägliche Arbeit als den Rahmen, in dem sie stattfindet. Es geht um Kosten, Märkte und Abhängigkeiten, um Sicherheit und um Regeln. Entscheider spüren das 2027 im Budget und in der Strategie.
+
+### 6. KI wird teurer, als die Preisliste verspricht
+
+Pro Leistung wird KI billiger, in Summe wird sie teurer. Das klingt nach einem Widerspruch und ist keiner. Epoch AI misst für gleiche Leistung einen Preisverfall von rund 47 % pro Quartal. Zwei Dinge treiben die Rechnung trotzdem nach oben. Erstens brauchen Agenten für eine Aufgabe ein Vielfaches an Token, weil sie planen, nachschlagen, prüfen und korrigieren. Zweitens steigt schlicht die Nutzung: Immer mehr Mitarbeitende arbeiten immer intensiver mit KI. Was als Lizenz für ein Pilotteam begann, wird zum Posten für die ganze Belegschaft. 2027 rechnen Unternehmen deshalb in Kosten pro erledigter Aufgabe, und es setzen sich weniger, dafür bessere Anwendungsfälle durch.
+
+Ein Produktivitätsgewinn, der nirgends ankommt, ist keiner. Er muss sich im Wachstum zeigen oder in den Kosten, und Kosten heißt auch Personal. Wer diese Entscheidung nicht trifft, bezahlt KI dauerhaft als Zusatzkosten. In Deutschland rechnen laut Bitkom nur 9 % der Firmen, die KI nutzen, mit einem deutlichen Stellenabbau. Und es gibt hier einen Weg, der in US-Texten fehlt: Wenn in den nächsten Jahren viele Babyboomer in Rente gehen, können Stellen frei bleiben, ohne dass jemand entlassen wird.
+
+> **Der Produktivitätsgewinn aus KI muss irgendwo ankommen: im Wachstum oder in den Kosten. Diese Entscheidung gehört vor das Projekt, nicht dahinter.**
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Vor jedem größeren KI-Vorhaben festlegen, wohin der Produktivitätsgewinn gehen soll. Kosten pro Vorgang messen, bevor ein Anwendungsfall ausgerollt wird. Für die Masse der Aufgaben offene und kleine Modelle prüfen, die oft reichen und deutlich weniger kosten.
+{% /infobox %}
+
+### 7. Dein nächster Kunde schickt seine KI vor
+
+Vergleichen, anfragen, einkaufen: Das übernimmt zunehmend ein Agent. Forrester erwartet, dass 2027 bei drei von vier B2B-Käufen ein Agent mitwirkt. Den Auftrag bekommt, wer sich vom Agenten bedienen lässt, von der Anfrage bis zum Kauf. Websites und digitale Dienste haben damit einen zweiten Nutzer, der anders arbeitet als ein Mensch. Er liest keine Bilder und klickt sich nicht durch Menüs. Er braucht Funktionen, die er direkt aufrufen kann, und eine klare Beschreibung, was sie tun.
+
+Die Werkzeuge dafür entstehen gerade. Mit [WebMCP](https://developer.chrome.com/docs/ai/webmcp) bietet eine Website Agenten ihre Funktionen direkt an, etwa Suche, Filter oder Checkout. Google und Microsoft entwickeln den Vorschlag gemeinsam, Chrome testet ihn seit Juni 2026 öffentlich. [MCP Apps](https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/) sind seit Januar 2026 offizieller Teil des Model Context Protocol und bringen die Bedienoberfläche eines Dienstes direkt in Claude, ChatGPT oder Microsoft 365 Copilot.
+
+Inhalte für die KI-Suche lesbar zu machen, oft GEO genannt, war das Thema 2026 und bleibt die Grundlage. Der nächste Schritt heißt Agent Experience, kurz AX, als Gegenstück zur User Experience. Dabei geht es darum, wie gut ein Agent deinen Dienst bedienen kann: anfragen, buchen, bestellen, sich anmelden. Dafür braucht es Werkzeuge, die ein Agent direkt aufrufen kann, also MCP-Server, WebMCP oder MCP Apps. Und es braucht eine Bedienungsanleitung für Agenten, etwa als Skill, die sagt, was geht und in welcher Reihenfolge.
+
+**Aus meiner eigenen Praxis:** Meine Design Library mit 181 Bildformeln und 102 Stilen (Stand Dezember 2026) läuft als MCP App. Wer sie verbindet, kann direkt aus dem Chat heraus Formeln und Stile suchen, ansehen und die Werte im eigenen Werkzeug nutzen. Verwaltet wird die Bibliothek nur von mir. Agenten können sie lesen, aber nicht verändern, und das ist eine Kostenentscheidung. Solange ein Agent nur liest, rechnet das Modell des Nutzers. Sobald er generieren darf, laufen die Rechenkosten über meine Rechnung. An einer zweiten Version, in der auch Bilder direkt in der MCP App entstehen, arbeite ich gerade. Wer seinen Dienst für Agenten öffnet, muss deshalb für jede Aktion klären, wer sie bezahlt.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Prüfen, ob Produkte, Preise und Verfügbarkeiten für Maschinen lesbar und aktuell sind. Danach die wichtigsten Abläufe, etwa Anfrage, Buchung oder Bestellung, über einen MCP-Server mit Anleitung für Agenten bedienbar machen. WebMCP ist noch im Test und gehört auf die Beobachtungsliste.
+{% /infobox %}
+
+### 8. Unabhängig ist, wer den Anbieter wechseln kann
+
+Bei digitaler Souveränität geht es meist um die Frage, wo die Daten liegen. Mindestens genauso wichtig ist, ob sich der Anbieter jederzeit wechseln lässt. Hier wage ich eine Prognose: Mitte 2027 lässt sich auf dem Niveau heutiger Spitzenmodelle vollständig auf deutscher oder europäischer Infrastruktur arbeiten.
+
+Worauf ich das stütze: Epoch AI maß im Frühjahr 2026 im Schnitt vier Monate Abstand zwischen den besten offenen und den besten geschlossenen Modellen. Wie schnell Abhängigkeit konkret wird, hat der Juni 2026 gezeigt. Anthropic musste Fable 5 und Mythos 5 auf Anweisung der US-Regierung abschalten. Fable 5 kam nach knapp drei Wochen zurück, Mythos 5 zunächst nur für ausgewählte US-Organisationen.
+
+Zwei Einschränkungen gehören zu meiner Prognose. Die stärksten offenen Modelle stammen überwiegend aus China. Sie laufen dann zwar in Europa, sind aber nicht hier entwickelt. Und auf nicht öffentlichen Benchmarks ist der Rückstand größer als auf den bekannten Ranglisten.
+
+Bei der ersten Einschränkung bewegt sich etwas. Mistral aus Paris hat im Oktober 2026 Mistral Large 4 als offenes Modell freigegeben und im Dezember erste Vorabversionen von Mistral 5 nachgelegt. Daraus kann 2027 eine offene Alternative werden, die auch in Europa entwickelt ist. Die Lizenz hat Auflagen für Hoster und große Unternehmen, die man vorher lesen sollte.
+
+Der Engpass liegt weniger beim Modell als beim Harness, also bei Werkzeugen und Infrastruktur, die die technischen Möglichkeiten gut zusammenführen. Ein offenes Modell allein ersetzt noch keinen Assistenten mit Websuche, Dateien, Gedächtnis und Anbindungen an die eigenen Systeme. Wer souverän arbeiten will, braucht beides.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Für jede KI-Anwendung festhalten, wie schnell sich Modell oder Anbieter wechseln ließen. Wo die Antwort „gar nicht“ lautet, gibt es Handlungsbedarf.
+{% /infobox %}
+
+### 9. Angriffe werden schneller, als Menschen reagieren können
+
+Cybersecurity wird 2027 ein Alltagsthema. Code und Agenten entstehen schneller, als sie sich prüfen lassen, und Angreifer nutzen dieselben Werkzeuge. Das trifft nicht nur neue KI-Dienste. Auch Bestandssysteme und Websites lassen sich damit schneller und gründlicher nach Lücken absuchen. Damit beginnt ein Wettrüsten zwischen Missbrauch und KI-Modellen, die ihn erkennen und verhindern sollen. Gartner rechnet damit, dass bis 2030 vier von fünf Organisationen mit öffentlich erreichbarer KI Angriffe erleben, die gezielt die Token-Kosten hochtreiben.
+
+Die Folgen spürt jeder, auch ohne eigene Sicherheitsabteilung. Anbieter melden häufiger Datenlecks, Passwörter müssen neu gesetzt werden, und immer mehr Dienste verlangen Passkeys oder eine Anmeldung mit zweitem Faktor. Der Login mit E-Mail und Passwort ist bald nicht mehr der Standard. Für den Arbeitsmarkt heißt das: Sicherheit ist ein Berufsfeld mit großer Zukunft, allerdings mit einer hohen Einstiegshürde.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Ausdrücklich in Cybersecurity investieren: in Personal, Weiterbildung und ein erweitertes Monitoring. Das gilt für alle Systeme, auch für Bestandssysteme und Websites. Die Abläufe für den Ernstfall überprüfen und testen, ob Abschaltung und Backup wirklich funktionieren. KI-Dienste, die von außen erreichbar sind, bekommen eine Budgetgrenze, sonst sind sie eine offene Kreditkarte. Passkeys und Zwei-Faktor-Anmeldung jetzt einführen, bevor Anbieter sie erzwingen.
+{% /infobox %}
+
+### 10. Die KI-Regeln der EU werden verbindlich
+
+2027 wird die KI-Verordnung im Alltag spürbar. Die Transparenzpflichten nach Artikel 50, also Kennzeichnung und Wasserzeichen, gelten seit August 2026. Für eigenständige Hochrisiko-Systeme nach Anhang III läuft die Frist am 2. Dezember 2027 ab. Wer international arbeitet, hat es zusätzlich mit mehreren Regelwerken zu tun.
+
+Bei der Kennzeichnung lohnt der genaue Blick. Eine Pflicht, jeden KI-Einsatz sichtbar zu kennzeichnen, steht in der Verordnung nicht. Artikel 50 nennt bestimmte Fälle. Chatbots müssen sich als KI zu erkennen geben, wenn das nicht ohnehin offensichtlich ist. Das maschinenlesbare Wasserzeichen ist Sache der Anbieter der Modelle. Wer KI-Inhalte veröffentlicht, muss sie vor allem dann sichtbar kennzeichnen, wenn ein Bild, ein Video oder eine Tonaufnahme echt wirkt und zu falschen Annahmen über Personen, Orte oder Ereignisse führen kann. Dazu kommen Texte zu Themen von öffentlichem Interesse, die ohne redaktionelle Prüfung erscheinen.
+
+Meine Regel: kennzeichnen, wo jemand getäuscht werden kann, und nicht überall, wo KI im Spiel war. Ein Werbemotiv aus der Bilddatenbank oder aus Photoshop war früher genauso überzeichnet und brauchte kein Label. Wer alles kennzeichnet, entwertet das Label. In einer Harris-Umfrage vertrauen 73 % einer vermutlich KI-generierten Anzeige weniger. Meine Prognose: 2027 kennzeichnen Unternehmen gezielter, weil sie sich mit den Regeln sicherer fühlen und weil sich Menschen an KI-Bilder gewöhnen.
+
+{% infobox type="tip" title="Was ich 2027 angehen würde" %}
+Bis Dezember 2027 klären, welche eigenen Anwendungen als Hochrisiko gelten und welche gar nicht betroffen sind. Eine klare Regel für die Kennzeichnung festlegen: Was wirkt echt, was ist erkennbar inszeniert? Plattformregeln und das Irreführungsverbot im UWG können trotzdem ein Label verlangen. Bei Grenzfällen gehört ein Jurist dazu.
+{% /infobox %}
+
+## Was über 2027 hinausreicht
+
+Drei Themen stehen weit oben in den Analystenlisten und fehlen in meinen zehn. Abtun will ich sie damit nicht. In allen drei Feldern passiert 2027 viel, und was dort entsteht, prägt die Folgejahre. Für die meisten Unternehmen, mit denen ich arbeite, stehen dort im kommenden Jahr aber noch keine Entscheidungen an:
+
+- **Physical AI:** Roboter und Maschinen, die mit KI in der physischen Welt handeln
+- **Weltmodelle:** KI, die räumliche und physikalische Zusammenhänge simuliert und daraus lernt
+- **Quantencomputing:** neue Rechenverfahren für Probleme, an denen heutige Rechner scheitern
+
+Wer in Produktion, Logistik oder Forschung arbeitet, sollte vor allem Physical AI und Weltmodelle im Blick behalten. Weltmodelle stehen bei Gartner bereits unter den Top 10 für 2027.
+
+## Wo ich anfangen würde
+
+Zehn Themen sind zu viele, um sie alle 2027 anzugehen. Müsste ich drei auswählen, wären es diese:
+
+{% infobox type="tip" title="Meine drei Themen für 2027" %}
+**Kontext (Thema 1)**\
+Weil fast alles andere daran hängt. Agenten urteilen nur so gut, wie sie dein Unternehmen kennen. Auch jede Oberfläche und jeder Dienst für Agenten baut auf diesem Wissen auf. Deshalb steht der Kontext bei mir an erster Stelle.
+
+**Cybersecurity (Thema 9)**\
+Weil Angriffe schneller werden und ein Vorfall alles andere stoppt. Sicherheit braucht 2027 eigenes Budget, eigene Leute und geübte Abläufe für den Ernstfall. Das gilt für die Systeme, die schon da sind, genauso wie für neue KI-Dienste.
+
+**Der Chat als Arbeitsplatz (Thema 3)**\
+Weil ein gutes Werkzeug für jeden Einzelnen in Summe den meisten Nutzen hebt. Wenn deine Leute ihre wichtigsten Systeme direkt aus dem Chat bedienen können, kommt KI im Alltag aller an und bleibt nicht bei wenigen Vorreitern.
+{% /infobox %}
+
+Der erste Schritt beim Kontext ist kleiner, als er klingt. Such dir einen Bereich aus und wähl die Dokumente aus, die dort wirklich gelten. Leg die zehn Begriffe fest, die jeder anders versteht, und schreib die fünf häufigsten Abläufe so auf, dass ein neuer Kollege sie ohne Rückfrage erledigen könnte. Was ein neuer Kollege versteht, versteht auch ein Agent.

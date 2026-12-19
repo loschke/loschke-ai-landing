@@ -36,7 +36,8 @@ export function ReviewLayer({ postSlug }: Props) {
     if (!active) return;
     const container = document.querySelector('[data-article-body]');
     if (!container) return;
-    const BLOCK_TAGS = new Set(['P', 'H2', 'H3', 'UL', 'OL', 'TABLE', 'BLOCKQUOTE', 'PRE']);
+    // ASIDE: Boxen aus den Markdoc-Tags (infobox, cta), damit sie im Review anklickbar sind
+    const BLOCK_TAGS = new Set(['P', 'H2', 'H3', 'UL', 'OL', 'TABLE', 'BLOCKQUOTE', 'PRE', 'ASIDE']);
     // Markdoc wraps the rendered content in its own <article>; descend through
     // single-child wrappers until the actual block elements are the children.
     let host: Element = container;
